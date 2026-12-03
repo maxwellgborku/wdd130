@@ -1,0 +1,33 @@
+/* The inherit property value causes the property value to match the computed value of the property of its parent element; */
+/* inheriting the value of the parent.  */
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: 100%;
+}
+
+/* Notice how this lets us ensure that all of the elements occupy the same amount of space, */
+/* despite the platform's default rules for each kind of widget. */
+input,
+textarea,
+select,
+button {
+    width: 150px;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* The <fieldset > needs to be positioned too, */
+/* so that the <legend > is positioned relative to it (otherwise the <legend> would be positioned relative to the <body>). */
+fieldset {
+    position: relative;
+}
+
+legend {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}

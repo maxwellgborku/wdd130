@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Forms</title>
+    <link rel="stylesheet" href="styles/poll-form.css">
+</head>
+
+<body>
+    <header>
+        <h1>WDD130 | HTML Form - User Poll</h1>
+    </header>
+    <main>
+        <form action="#">
+            <fieldset>
+                <legend>Contact Information</legend>
+                <div class="form-item label-narrow">
+                    <label for="username">Fullname:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-item label-narrow">
+                    <label for="useremail">Email:</label>
+                    <input type="text" id="useremail" name="useremail" required>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Questions</legend>
+                <div class="form-item lable-wide">
+                    <label for="browser">What is your favourite browser?</label>
+                    <select name="browser" id="browser">
+                        <option value="Chrome">Chrome</option>
+                        <option value="Edge">Edge</option>
+                        <option value="Firefox">Firefox</option>
+                        <option value="Brave">Brave</option>
+                    </select>
+                </div>
+                <div class="form-item lable-wide">
+                    <label for="pet">Do you have a household pet?</label>
+                    <input type="checkbox" id="pet" name="pet">
+                </div>
+                <label for="places">List the places you have lived:</label>
+                <textarea id="places" name="places" rows="4" placeholder="Ho Ghana, Accra Ghana, Takrodi Ghana, Kpando Ghana"></textarea>
+            </fieldset>
+            <button type="submit"> Submit Poll</button>
+        </form>
+    </main>
+    <footer>
+        <p>©2026 | HTML Form - User Poll Activity | Maxwell Gborku</p>
+    </footer>
+</body>
+
+</html>
