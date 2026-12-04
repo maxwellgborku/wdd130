@@ -131,7 +131,7 @@ article {
 }
 
 .adventures-gallery figure {
-    margin: o;
+    margin: 0;
     text-align: center;
     flex: 1px;
 
