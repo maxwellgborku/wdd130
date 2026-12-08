@@ -206,7 +206,7 @@ input,
 textarea {
     width: 100%;
     padding: 10px;
-    border: 1px solid #999;
+    border: 1px solid #1a1a1a;
     border-radius: 6px;
     font-size: 1rem;
     margin: 0;
@@ -214,7 +214,7 @@ textarea {
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-    color: #bbb;
+    color: #ccc;
 }
 
 /* Radio buttons */
@@ -263,8 +263,9 @@ textarea {
 .contact-form button {
     width: 100%;
     padding: 10px;
-    background-color: #e9e9e9;
-    border: 1px solid #999;
+    background-color: #023047;
+    color: #fff;
+    border: 1px solid #219ebc;
     border-radius: 6px;
     cursor: pointer;
     font-size: 1rem;
@@ -273,7 +274,7 @@ textarea {
 /* ===== EMPLOYEES ===== */
 .employees {
     text-align: center;
-    border: 1px solid #000;
+    border: 1px solid #1a1a1a;
     padding: 20px;
     margin: 20px 0;
 }
@@ -292,3 +293,113 @@ textarea {
     width: 120px;
     height: 120px;
 } */
+
+/* Camping gallery edition */
+.camping h1 {
+    margin-bottom: 20px;
+}
+
+.camping-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.camping-gallery img {
+    width: 100%;
+    height: 220;
+    object-fit: cover;
+    display: block;
+    border-radius: 5px;
+}
+
+/* index edition */
+.gif {
+    position: relative;
+    text-align: center;
+}
+
+.gif img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.info {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    width: 100%;
+}
+
+.info h1 {
+    color: #fff;
+    text-shadow: #1a1a1a;
+}
+
+.info a {
+    background-color: #023047;
+    color: #fff;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #fff;
+}
+
+.purpose-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.pics img {
+    width: 100%;
+    height: 200px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+
+.pics figcaption {
+    text-align: center;
+    padding: 10px;
+}
+
+.family {
+    background-color: #219ebc;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.family img {
+    width: 60%;
+    height: auto;
+    box-shadow: 5px 5px 10px #023047;
+}
+
+.family-text {
+    background-color: #023047;
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+    width: 40%;
+    margin-left: -50px;
+    box-shadow: 5px 5px 10px black;
+}
+
+.family-text a {
+    background-color: #ccc;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.family-text h2 {
+    color: #fff;
+}
