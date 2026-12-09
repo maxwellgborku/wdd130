@@ -98,6 +98,10 @@ article {
     /* white text – make sure there is enough contrast with the background-color */
 }
 
+.hero article h2 {
+    margin-left: 50px;
+}
+
 .hero article {
     position: absolute;
     bottom: 5px;
@@ -177,8 +181,9 @@ h1 {
 
 .contact-grid iframe {
     width: 100%;
-    height: 520px;
+    height: 530px;
     border: 0;
+    border-radius: 10px;
 }
 
 /* ===== FORM - MAIN LAYOUT ===== */
@@ -189,6 +194,12 @@ h1 {
 }
 
 /* Name, Email, Message Purpose - label left, input right */
+.contact-form {
+    background-color: #ccc;
+    padding: 10px;
+    border-radius: 10px;
+}
+
 .form-row {
     display: grid;
     grid-template-columns: 90px 1fr;
@@ -271,6 +282,18 @@ textarea {
     font-size: 1rem;
 }
 
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+legend {
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding: 0;
+}
+
 /* ===== EMPLOYEES ===== */
 .employees {
     text-align: center;
@@ -307,7 +330,7 @@ textarea {
 
 .camping-gallery img {
     width: 100%;
-    height: 220;
+    height: 220px;
     object-fit: cover;
     display: block;
     border-radius: 5px;
@@ -337,7 +360,7 @@ textarea {
 
 .info h1 {
     color: #fff;
-    text-shadow: #1a1a1a;
+    text-shadow: 1px 1px #023047;
 }
 
 .info a {
@@ -347,6 +370,22 @@ textarea {
     text-decoration: none;
     border-radius: 5px;
     border: 1px solid #fff;
+}
+
+.wording {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.wording a {
+    background-color: #219ebc;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    border-radius: 5px;
+    margin-bottom: 30px;
 }
 
 .purpose-grid {
@@ -360,6 +399,7 @@ textarea {
     height: 200px;
     border: 2px solid #ccc;
     border-radius: 5px;
+    box-shadow: 2px 2px 2px 2px #023047;
 }
 
 .pics figcaption {
@@ -386,7 +426,7 @@ textarea {
     padding: 30px;
     text-align: center;
     width: 40%;
-    margin-left: -50px;
+    /* margin-left: -50px; */
     box-shadow: 5px 5px 10px black;
 }
 
@@ -402,4 +442,147 @@ textarea {
 
 .family-text h2 {
     color: #fff;
+}
+
+/* trips.html edition */
+.trips-main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.trips-call {
+    text-align: center;
+    background-color: #023047;
+    color: white;
+    padding: 50px 20px;
+    border-radius: 10px;
+}
+
+.trips-call a {
+    background-color: #219ebc;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.trips-call h1 {
+    color: #fff;
+}
+
+.trips-pics {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    margin: 40px;
+}
+
+.trips-pic {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 3px 3px 10px #219ebc;
+}
+
+.trips-pic big {
+    border: 3px solid #023047;
+    transform: scale(1.03);
+}
+
+.trips-pic img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.trips-pic ul {
+    list-style: none;
+    padding: 0;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #023047;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* 
+.darkblue {
+    background: #023047;
+    color: #fff;
+}
+
+.cureleanblue {
+    background: #219ebc;
+    color: #fff;
+} */
+
+.white,
+.cureleanblue,
+.darkblue {
+    background: #ccc;
+    color: #219ebc;
+}
+
+.trips-pic a {
+    background-color: #219ebc;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* table edition */
+.trips-table-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.trips-table-section th,
+.trips-table-section td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+.trips-table-section th {
+    background-color: #023047;
+    color: white;
+}
+
+.trips-table-section tr:nth-child(even) {
+    background-color: #ccc;
+}
+
+/* help section */
+.trips-help {
+    background-color: #ccc;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+.trips-help a {
+    background-color: #219ebc;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
 }
