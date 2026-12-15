@@ -25,8 +25,13 @@
         <form action="https://formsubmit.co/maxwellgborku@gmail.com" method="POST">
             <div class="Wishes">
                 <label for="Wishes">Your Blessings</label><br>
-                <textarea type="text" id="Wishes" name="Birthday Wishes" placeholder="Type Your Blessings Here..."></textarea>
+                <textarea id="Wishes" name="message" placeholder="Type Your Blessings Here..." required></textarea>
             </div>
+
+            <input type="hidden" name="_subject" value="New Birthday Blessing For You!">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+
             <button type="submit">Send Blessings</button>
         </form>
         <h2>God Bless You</h2>
